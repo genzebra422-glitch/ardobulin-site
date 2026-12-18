@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Степан Николаевич Ардобулин</title>
+<meta name="description" content="Персональный сайт Степана Николаевича Ардобулина">
+<style>
+  :root{
+    --bg:#0f1220; --card:#181c30; --accent:#7c6cf7; --accent2:#4fd1c5;
+    --text:#eef0ff; --muted:#9aa0c3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Segoe UI',Arial,sans-serif;
+    background:linear-gradient(160deg,#0f1220 0%,#1a1040 60%,#0f1220 100%);
+    color:var(--text); min-height:100vh;
+  }
+  header{
+    text-align:center; padding:90px 20px 60px;
+    background:radial-gradient(circle at 50% 0%,rgba(124,108,247,.25),transparent 60%);
+  }
+  .avatar{
+    width:120px;height:120px;border-radius:50%;
+    margin:0 auto 25px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;align-items:center;justify-content:center;
+    font-size:44px;font-weight:700;color:#fff;
+    box-shadow:0 0 40px rgba(124,108,247,.5);
+  }
+  h1{font-size:clamp(28px,5vw,46px);letter-spacing:.5px}
+  .subtitle{color:var(--muted);font-size:18px;margin-top:12px}
+  .badge{
+    display:inline-block;margin-top:20px;padding:8px 22px;border-radius:30px;
+    border:1px solid var(--accent);color:var(--accent2);font-size:14px;letter-spacing:1px;
+  }
+  nav{
+    display:flex;justify-content:center;gap:30px;flex-wrap:wrap;
+    padding:18px;position:sticky;top:0;background:rgba(15,18,32,.85);
+    backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);z-index:10;
+  }
+  nav a{color:var(--muted);text-decoration:none;font-size:15px;transition:.2s}
+  nav a:hover{color:var(--accent2)}
+  main{max-width:860px;margin:0 auto;padding:40px 20px}
+  section{margin-bottom:60px}
+  h2{font-size:26px;margin-bottom:20px;position:relative;padding-left:16px}
+  h2::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;
+    border-radius:4px;background:linear-gradient(var(--accent),var(--accent2))}
+  .card{
+    background:var(--card);border-radius:16px;padding:24px 28px;
+    border:1px solid rgba(255,255,255,.06);margin-bottom:16px;
+    transition:transform .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-3px);border-color:rgba(124,108,247,.4)}
+  .card h3{margin-bottom:8px;font-size:18px}
+  .card p{color:var(--muted);line-height:1.6;font-size:15px}
+  .tag{display:inline-block;background:rgba(124,108,247,.15);color:var(--accent2);
+    padding:4px 12px;border-radius:12px;font-size:13px;margin:4px 4px 0 0}
+  .contacts a{
+    display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;
+    padding:14px 20px;border-radius:12px;background:var(--card);margin-bottom:10px;
+    border:1px solid rgba(255,255,255,.06);transition:.2s;font-size:16px;
+  }
+  .contacts a:hover{border-color:var(--accent);color:var(--accent2)}
+  footer{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px;
+    border-top:1px solid rgba(255,255,255,.06)}
+  @media(max-width:600px){header{padding:60px 16px 40px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="avatar">СА</div>
+  <h1>Степан Николаевич Ардобулин</h1>
+  <p class="subtitle">Персональный сайт</p>
+  <span class="badge">Добро пожаловать</span>
+</header>
+
+<nav>
+  <a href="#about">Обо мне</a>
+  <a href="#interests">Интересы</a>
+  <a href="#achievements">Достижения</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+
+<main>
+
+  <section id="about">
+    <h2>Обо мне</h2>
+    <div class="card">
+      <p>Меня зовут Степан Николаевич Ардобулин. Это мой личный сайт, созданный для представления
+      в сети интернет. Здесь собрана краткая информация обо мне, моих интересах и достижениях.</p>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h2>Интересы</h2>
+    <div class="card">
+      <h3>Чем я занимаюсь</h3>
+      <p>Сфера интересов: наука и образование, современные информационные технологии,
+      чтение и самообразование.</p>
+      <div>
+        <span class="tag">Информационные технологии</span>
+        <span class="tag">Наука</span>
+        <span class="tag">Образование</span>
+        <span class="tag">Чтение</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Достижения</h2>
+    <div class="card">
+      <h3>Учёба</h3>
+      <p>Успешное освоение образовательной программы, участие в олимпиадах и конкурсах.</p>
+    </div>
+    <div class="card">
+      <h3>Проекты</h3>
+      <p>Создание собственных проектов, в том числе этого персонального сайта.</p>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <div class="contacts">
+      <a href="mailto:stepan@ardobulin.ru">✉ stepan@ardobulin.ru</a>
+      <a href="tel:+70000000000">☎ +7 (000) 000-00-00</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Степан Николаевич Ардобулин. Все права защищены.
+</footer>
+
+</body>
+</html>
